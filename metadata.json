@@ -1,0 +1,5 @@
+{
+  "name": "Fourier Fun 3D",
+  "description": "An interactive, 3D visualization of Fourier Series designed to make learning math intuitive and fun. Explore how rotating circles create complex waves!",
+  "requestFramePermissions": []
+}
